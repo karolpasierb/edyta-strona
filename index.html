@@ -1,0 +1,368 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edyta | Agentka Nieruchomości</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f5ef;
+    color: #23352c;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 8%;
+    background: #f7f5ef;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #b4975a;
+}
+
+nav a {
+    text-decoration: none;
+    color: #23352c;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background:
+    linear-gradient(90deg, rgba(20,40,30,.8), rgba(20,40,30,.15)),
+    url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero small {
+    color: #e4c98a;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    margin: 20px 0;
+    line-height: 1.05;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #eee;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #b4975a;
+    color: white;
+    padding: 16px 27px;
+    text-decoration: none;
+    border-radius: 3px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #917442;
+    transform: translateY(-2px);
+}
+
+section {
+    padding: 85px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title small {
+    color: #b4975a;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.section-title h2 {
+    font-size: 38px;
+    margin-top: 15px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.1);
+}
+
+.card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 22px;
+}
+
+.card-info h3 {
+    margin-bottom: 10px;
+}
+
+.card-info p {
+    color: #777;
+    margin: 8px 0;
+}
+
+.price {
+    color: #b4975a;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.about {
+    background: #23352c;
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.about img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.about h2 {
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.about p {
+    color: #d3d9d4;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 40px;
+    margin: 20px 0;
+}
+
+.contact p {
+    margin-bottom: 25px;
+    color: #666;
+}
+
+footer {
+    background: #17251d;
+    color: #ccc;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+@media (max-width: 800px) {
+    header {
+        padding: 20px;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 70vh;
+        padding: 40px 25px;
+    }
+
+    section {
+        padding: 60px 22px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .about h2,
+    .contact h2 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">EDYTA<span>.</span></div>
+
+    <nav>
+        <a href="#oferty">Oferty</a>
+        <a href="#o-mnie">O mnie</a>
+        <a href="#kontakt">Kontakt</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <small>Agentka nieruchomości</small>
+        <h1>Znajdź miejsce,<br>które nazwiesz domem.</h1>
+
+        <p>
+            Pomagam spełniać marzenia o własnym miejscu.
+            Z pasją, zaangażowaniem i pełnym wsparciem
+            na każdym etapie transakcji.
+        </p>
+
+        <a href="#oferty" class="btn">Poznaj moje oferty</a>
+    </div>
+</section>
+
+<section id="oferty">
+    <div class="section-title">
+        <small>Wybrane nieruchomości</small>
+        <h2>Znajdź swoje miejsce</h2>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80">
+            <div class="card-info">
+                <h3>Nowoczesny dom</h3>
+                <p>📍 Białystok i okolice</p>
+                <p>🏡 150 m² · 5 pokoi</p>
+                <div class="price">899 000 zł</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80">
+            <div class="card-info">
+                <h3>Dom z ogrodem</h3>
+                <p>📍 Spokojna okolica</p>
+                <p>🏡 120 m² · 4 pokoje</p>
+                <div class="price">749 000 zł</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80">
+            <div class="card-info">
+                <h3>Elegancka rezydencja</h3>
+                <p>📍 Podlasie</p>
+                <p>🏡 220 m² · 6 pokoi</p>
+                <div class="price">1 250 000 zł</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="o-mnie">
+
+    <div>
+        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=80">
+    </div>
+
+    <div>
+        <small style="color:#d2b578; letter-spacing:3px;">
+            Poznaj mnie
+        </small>
+
+        <h2>Więcej niż nieruchomości.</h2>
+
+        <p>
+            Nazywam się Edyta i wierzę, że dom to coś więcej
+            niż cztery ściany. To emocje, bezpieczeństwo i
+            początek nowego rozdziału.
+
+            <br><br>
+
+            Wspieram moich klientów w sprzedaży, zakupie
+            i wynajmie nieruchomości. Dbam o każdy detal,
+            aby cały proces był spokojny, przejrzysty
+            i dopasowany do Twoich potrzeb.
+        </p>
+
+        <a href="#kontakt" class="btn">Porozmawiajmy</a>
+    </div>
+
+</section>
+
+<section class="contact" id="kontakt">
+    <div class="section-title">
+        <small>Jestem tutaj dla Ciebie</small>
+        <h2>Porozmawiajmy o Twoich planach.</h2>
+    </div>
+
+    <p>Chcesz kupić, sprzedać lub wynająć nieruchomość?</p>
+
+    <!-- WSTAW PRAWIDŁOWY NUMER TELEFONU -->
+    <a href="tel:+48500000000" class="btn">
+        Zadzwoń do mnie
+    </a>
+</section>
+
+<footer>
+    © 2026 Edyta | Agentka Nieruchomości
+</footer>
+
+</body>
+</html>
